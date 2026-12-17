@@ -1,6 +1,10 @@
 # Pocket Phone version history
 
-This is a historical changelog for the Minecraft Java **1.21.11 / Fabric** builds. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The [latest published GitHub release](https://github.com/evanbluewasabi/pocket-phone/releases/latest) is **2.0.31**. Older files are retained for comparison and troubleshooting, not recommended over the current release.
+This is a historical changelog for the Minecraft Java **1.21.11 / Fabric** builds. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The [latest published GitHub release](https://github.com/evanbluewasabi/pocket-phone/releases/latest) is **2.0.32**. Older files are retained for comparison and troubleshooting, not recommended over the current release.
+
+## 2.0.32: Mod Menu contributor credit
+
+Added `GumpDisease` under Contributors in Mod Menu. `evanredwasabi` remains the author. No gameplay or platform compatibility changes.
 
 ## 2.0.31: Mod Menu credit
 
