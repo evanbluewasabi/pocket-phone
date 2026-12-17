@@ -24,7 +24,6 @@ This is a **source overlay**, not the full mod or a standalone Gradle project. I
 ## Credits
 
 - **evanredwasabi**: project lead and maintainer of this Pocket Phone edition.
-- **Codex**: AI assistance with development, testing, and release documentation.
 
 ## License
 
