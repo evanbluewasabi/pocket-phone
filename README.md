@@ -11,13 +11,15 @@ Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This 
 - **Fast FaceTime video: Windows x64 only.** The roughly 30 FPS H.264 mode needs [Windows Media Foundation](https://learn.microsoft.com/windows/win32/medfound/h-264-video-encoder) on both clients. The mod is designed to fall back to JPEG when either client cannot use H.264, but Mac-to-Windows and Mac-to-Mac calls have not been tested.
 - **Core phone apps:** The launcher, in-game Camera and Photos, and other core features have not been verified on macOS. Don’t assume they work just because Minecraft and Fabric run on a Mac. The included build scripts also target Windows.
 
-[Download the latest JAR](../../releases/latest) · [View version history and known issues](CHANGELOG.md)
+[Download the latest JAR](https://github.com/evanbluewasabi/pocket-phone/releases/latest) · [View version history and known issues](CHANGELOG.md)
 
 ## About this repository
 
 This is a **source overlay**, not the full mod or a standalone Gradle project. It only contains the authored additions, changes, build scripts and tests. It does not include the original Pocket Phone JAR, recovered baseline sources, Minecraft binaries, WebView2 SDK redistributables, or a packaged release. The three transformations in `overlay/` store added text and references to spans in private baseline sources, not the recovered class bodies.
 
-This repository does not grant a license to the original mod, third-party assets, or dependencies. No project license has been selected here. See [provenance](docs/PROVENANCE.md) before redistributing any builds or dependencies.
+## License
+
+Original source contributions that evanredwasabi has rights to license are available under the [MIT License](LICENSE). Keep the copyright and license notices when reusing them. The original mod, third-party materials, and assembled release JARs are not licensed as a whole by this repository. See [license scope](LICENSE-SCOPE.md) and [source provenance](docs/PROVENANCE.md).
 
 ## Build on Windows
 

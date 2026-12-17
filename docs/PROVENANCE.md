@@ -9,3 +9,5 @@ This is the source-only companion to the verified Pocket Phone 2.0.30 build. The
 - Standalone local rebuilds recompile both Windows helpers, so their binary fingerprints can differ from the previously verified release. The new local build is independently checked by the headless suite.
 
 The main source repository can be cloned and reviewed without the private inputs. Building a runnable mod requires the inputs in the README.
+
+The [MIT License](../LICENSE) applies only to original contributions that evanredwasabi has rights to license. See [license scope](../LICENSE-SCOPE.md); no third-party grant or permission to redistribute the assembled JAR as a whole is implied.
