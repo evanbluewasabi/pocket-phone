@@ -1,6 +1,10 @@
 # Pocket Phone version history
 
-This is a historical changelog for the Minecraft Java **1.21.11 / Fabric** builds. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The [current installable release](https://github.com/evanbluewasabi/pocket-phone/releases/tag/v2.0.30) is **2.0.30**. Older files are retained for comparison and troubleshooting, not recommended over the current release.
+This is a historical changelog for the Minecraft Java **1.21.11 / Fabric** builds. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The [latest published GitHub release](https://github.com/evanbluewasabi/pocket-phone/releases/tag/v2.0.30) is **2.0.30**. Older files are retained for comparison and troubleshooting, not recommended over the current release.
+
+## 2.0.31: Mod Menu credit
+
+Added the `evanredwasabi` author credit shown by Fabric Mod Menu. This is a metadata-only update; features and Windows/macOS compatibility are unchanged.
 
 ## 2.0.30 through 2.0.26: FaceTime and the launcher
 

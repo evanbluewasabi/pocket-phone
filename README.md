@@ -1,4 +1,4 @@
-# Pocket Phone 2.0.30
+# Pocket Phone 2.0.31
 
 Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
 
@@ -11,7 +11,7 @@ Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This 
 - **Fast FaceTime video: Windows x64 only.** The roughly 30 FPS H.264 mode needs [Windows Media Foundation](https://learn.microsoft.com/windows/win32/medfound/h-264-video-encoder) on both clients. The mod is designed to fall back to JPEG when either client cannot use H.264, but Mac-to-Windows and Mac-to-Mac calls have not been tested.
 - **Core phone apps:** The launcher, in-game Camera and Photos, and other core features have not been verified on macOS. Don’t assume they work just because Minecraft and Fabric run on a Mac. The included build scripts also target Windows.
 
-[Download the latest JAR](https://github.com/evanbluewasabi/pocket-phone/releases/latest) · [View version history and known issues](CHANGELOG.md)
+[Latest GitHub release](https://github.com/evanbluewasabi/pocket-phone/releases/latest) · [View version history and known issues](CHANGELOG.md)
 
 ## About this repository
 

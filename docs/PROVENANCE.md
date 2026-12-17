@@ -1,6 +1,6 @@
 # Source provenance and build boundary
 
-This is the source-only companion to the verified Pocket Phone 2.0.30 build. The released binary is identified by SHA-256 `9f3185123da702e3327d25e80491c360c118fcbc2dd833eea1bb181b23c3aaa2`; the binary is not tracked here.
+The verified 2.0.31 JAR changes only the version and adds the Mod Menu author credit (`evanredwasabi`) in `fabric.mod.json` compared with 2.0.30. Its SHA-256 is `e8c0b8938c0204e9e03d3e984cf55b55ea5f03ab522ee0b54bf3498aff119ebb`. Release binaries are not tracked here.
 
 - `src/` contains source additions for the client, independent in-game front lens and render hooks, handset UI, apps, and codec bridge. `browser/` and `codec/` contain the authored Windows helper source. The H.264 helper calls Windows Media Foundation rather than redistributing an encoder implementation.
 - `Patch.java`, `LauncherPatch.java` and `CallPatch.java` describe bytecode transformations created for this overlay. They patch the local donor's `PhoneScreen`, `PocketClient`, `Cloud`, `Dialer`, `Sound` and player render mixin, and update Fabric metadata and the mixin list. The Java source and compiled classes of those original implementations are not tracked.

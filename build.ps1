@@ -40,7 +40,7 @@ foreach($f in 'assemble.ps1','classpath.ps1','checks-inner.ps1'){
 Push-Location $run
 try{& "$run/assemble.ps1" -Base $Base -LibraryList $LibraryList}
 finally{Pop-Location}
-$jar=Join-Path $run 'pocket-phone-2.0.30+1.21.11.jar'
+$jar=Join-Path $run 'pocket-phone-2.0.31+1.21.11.jar'
 if(!(Test-Path -LiteralPath $jar -PathType Leaf)){throw 'The build did not produce a JAR'}
 [IO.File]::WriteAllText((Join-Path $work 'latest.txt'),$id)
 [pscustomobject]@{ Jar=$jar; SHA256=(Get-FileHash -LiteralPath $jar).Hash }

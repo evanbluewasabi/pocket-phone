@@ -128,7 +128,16 @@ class Patch {
        var b=z.getInputStream(e).readAllBytes();
        if(n.equals("pocket.mixins.json"))b=new String(b).replace("\"WorldCameraMixin\"","\"WorldCameraMixin\", \"SelfieMixin\", \"ReachMixin\", \"FrontRenderMixin\", \"FrontTargetMixin\", \"FrontCameraContextMixin\"").getBytes();
        if(Set.of(p+"PhoneScreen.class",p+"PocketClient.class",p+"Cloud.class",p+"Dialer.class",p+"Sound.class",p+"mixin/PlayerRenderMixin.class").contains(n))b=edit(b);
-       if(n.equals("fabric.mod.json"))b=new String(b).replace("1.9.1+","2.0.30+").getBytes();
+       if(n.equals("fabric.mod.json")){
+         var utf8=java.nio.charset.StandardCharsets.UTF_8;
+         var metadata=new String(b,utf8);
+         var version="\"version\": \"1.9.1+1.21.11\",";
+         var name="\"name\": \"Pocket Phone\",";
+         if(!metadata.contains(version)||!metadata.contains(name)||metadata.contains("\"authors\""))
+           throw new Exception("Unexpected donor metadata; preserve existing author credits");
+         b=metadata.replace(version,"\"version\": \"2.0.31+1.21.11\",")
+           .replace(name,name+"\n  \"authors\": [\"evanredwasabi\"],").getBytes(utf8);
+       }
        if(all.put(n,b)!=null&&!n.matches("dev/pocket/(Video(Rate)?|CameraFeed)([$][^/]*)?[.]class"))throw new Exception(n);
      }
    }
@@ -151,7 +160,7 @@ class Patch {
      var c=new ClassNode();new ClassReader(e.getValue()).accept(c,0);
      for(var m:c.methods){new Analyzer<BasicValue>(new BasicVerifier()).analyze(c.name,m);count++;}
    }
-   try(var out=new ZipOutputStream(Files.newOutputStream(Path.of("pocket-phone-2.0.30+1.21.11.jar")))){
+   try(var out=new ZipOutputStream(Files.newOutputStream(Path.of("pocket-phone-2.0.31+1.21.11.jar")))){
      for(var e:all.entrySet()){var ze=new ZipEntry(e.getKey());ze.setTime(0);out.putNextEntry(ze);out.write(e.getValue());out.closeEntry();}
    }
    System.out.println("PASS "+hits+" hooks, "+count+" methods verified");
