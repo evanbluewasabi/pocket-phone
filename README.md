@@ -2,6 +2,17 @@
 
 Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
 
+## Windows and macOS compatibility
+
+**Windows x64 is the tested platform. macOS compatibility is unverified** on both Apple silicon and Intel Macs. This project does not currently ship a supported macOS build.
+
+- **Search and in-phone web video (including YouTube): Windows only.** These use the [Microsoft Edge WebView2 Runtime](https://learn.microsoft.com/microsoft-edge/webview2/), not the system browser.
+- **Music controls: Windows only.** The Music app controls active [Windows media sessions](https://learn.microsoft.com/uwp/api/windows.media.control.globalsystemmediatransportcontrolssessionmanager).
+- **Fast FaceTime video: Windows x64 only.** The roughly 30 FPS H.264 mode needs [Windows Media Foundation](https://learn.microsoft.com/windows/win32/medfound/h-264-video-encoder) on both clients. The mod is designed to fall back to JPEG when either client cannot use H.264, but Mac-to-Windows and Mac-to-Mac calls have not been tested.
+- **Core phone apps:** The launcher, in-game Camera and Photos, and other core features have not been verified on macOS. Don’t assume they work just because Minecraft and Fabric run on a Mac. The included build scripts also target Windows.
+
+[Download the latest JAR](../../releases/latest) · [View version history and known issues](CHANGELOG.md)
+
 ## About this repository
 
 This is a **source overlay**, not the full mod or a standalone Gradle project. It only contains the authored additions, changes, build scripts and tests. It does not include the original Pocket Phone JAR, recovered baseline sources, Minecraft binaries, WebView2 SDK redistributables, or a packaged release. The three transformations in `overlay/` store added text and references to spans in private baseline sources, not the recovered class bodies.
