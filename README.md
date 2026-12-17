@@ -21,6 +21,11 @@ Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This 
 
 This is a **source overlay**, not the full mod or a standalone Gradle project. It only contains the authored additions, changes, build scripts and tests. It does not include the original Pocket Phone JAR, recovered baseline sources, Minecraft binaries, WebView2 SDK redistributables, or a packaged release. The three transformations in `overlay/` store added text and references to spans in private baseline sources, not the recovered class bodies.
 
+## Credits
+
+- **evanredwasabi**: project lead and maintainer of this Pocket Phone edition.
+- **wasabi (OpenAI)**: AI assistance with development, testing, and release documentation.
+
 ## License
 
 Original source contributions that evanredwasabi has rights to license are available under the [MIT License](LICENSE). Keep the copyright and license notices when reusing them. The original mod, third-party materials, and assembled release JARs are not licensed as a whole by this repository. See [license scope](LICENSE-SCOPE.md) and [source provenance](docs/PROVENANCE.md).
