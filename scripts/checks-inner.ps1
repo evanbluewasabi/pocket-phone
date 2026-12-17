@@ -11,7 +11,7 @@ java -cp $cp dev.pocket.HandsetTurnTest
 if($LASTEXITCODE){throw 'turn geometry'}
 java -cp $cp dev.pocket.HudClearanceTest
 if($LASTEXITCODE){throw 'vanilla HUD geometry'}
-java -cp $cp dev.pocket.Checks $Base pocket-phone-2.0.31+1.21.11.jar
+java -cp $cp dev.pocket.Checks $Base pocket-phone-2.0.32+1.21.11.jar
 if($LASTEXITCODE){throw 'checks'}
 java -cp $cp dev.pocket.BrowserEngineTest
 if($LASTEXITCODE){throw 'web URL checks'}
@@ -31,7 +31,7 @@ if($LASTEXITCODE){throw "Call defaults checks failed"}
 java -cp $cp dev.pocket.HomeLayoutTest
 if($LASTEXITCODE){throw 'launcher'}
 
-$livecp="$folder;pocket-phone-2.0.31+1.21.11.jar;$mc;"+($libs -join ';')
+$livecp="$folder;pocket-phone-2.0.32+1.21.11.jar;$mc;"+($libs -join ';')
 java -cp $livecp dev.pocket.FaceCommandTest
 if($LASTEXITCODE){throw "Patched command hook"}
 java -cp $livecp dev.pocket.FacePairTest
