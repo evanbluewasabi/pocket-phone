@@ -24,7 +24,7 @@ This is a **source overlay**, not the full mod or a standalone Gradle project. I
 ## Credits
 
 - **evanredwasabi**: project lead and maintainer of this Pocket Phone edition.
-- **GumpDisease**
+- **GumpDisease**: Former project owner.
 
 ## License
 
