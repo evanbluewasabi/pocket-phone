@@ -1,2 +1,34 @@
-# pocket-phone
-Pocket Phone 2.0.30 source patch kit for Minecraft Fabric 1.21.11.
+# Pocket Phone 2.0.30
+
+Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
+
+## About this repository
+
+This is a **source overlay**, not the full mod or a standalone Gradle project. It only contains the authored additions, changes, build scripts and tests. It does not include the original Pocket Phone JAR, recovered baseline sources, Minecraft binaries, WebView2 SDK redistributables, or a packaged release. The three transformations in `overlay/` store added text and references to spans in private baseline sources, not the recovered class bodies.
+
+This repository does not grant a license to the original mod, third-party assets, or dependencies. No project license has been selected here. See [provenance](docs/PROVENANCE.md) before redistributing any builds or dependencies.
+
+## Build on Windows
+
+Use PowerShell 7 (`pwsh`), a JDK with Java 21 or later, and the in-box 64-bit .NET Framework C# compiler. The scripts run from already-populated Fabric Loom/Gradle caches; they do not install dependencies, log in or launch Minecraft. A fresh Windows machine without the local inputs below cannot build this overlay from the clone alone.
+
+| Local input | What it supplies |
+| --- | --- |
+| Original `pocket-phone-1.9.1+1.21.11.jar` | Unmodified donor from your own copy. SHA-256: `646913aaa0cc026b6ea082160bc831266f67e49eff486a007e6fd4563c65d48e`. |
+| Local 1.9.1 recovered source directory | `CameraFeed.java`, `Video.java`, and `VideoRate.java` from the matching recovery workspace. Their normalized hashes must match the manifests in `overlay/`. |
+| Local library list and Loom cache | Semicolon-separated absolute JAR paths; first the named merged Minecraft 1.21.11 JAR, then the named Fabric API JAR. Include the loader, voice chat API and other locally provisioned dependencies for that build. The build uses Tiny Remapper 0.12.2, ASM 9.9, Mapping IO 0.8.0 and MixinExtras 0.5.0 from the cache. |
+| WebView2 Windows x64 build inputs | `Microsoft.Web.WebView2.Core.dll` and `WebView2Loader.dll` from Microsoft.Web.WebView2 1.0.4370.26, plus the corresponding `LICENSE.txt` and `NOTICE.txt`. The helper script checks the DLL digests. |
+
+Supply paths explicitly or place the inputs under the ignored `inputs/` folder as shown:
+
+```powershell
+.\build.ps1 -Base .\inputs\pocket-phone-1.9.1+1.21.11.jar `
+  -RecoverySource .\inputs\recovery-source `
+  -LibraryList .\inputs\libs.txt `
+  -WebViewSdk .\inputs\webview2
+.\checks.ps1 -Base .\inputs\pocket-phone-1.9.1+1.21.11.jar -LibraryList .\inputs\libs.txt
+```
+
+`build.ps1` prints the resulting JAR path and SHA-256. It builds in an ignored `.work/` folder, not in your launcher or world directory. Local rebuilds may have a different JAR digest because the two native helpers are recompiled locally. `checks.ps1` runs the headless suite using disposable protocol fixtures. It does not launch Minecraft. Source for the earlier in-game integration fixtures is included for reference; the launcher harness and captured media are not included.
+
+If you already have a verified build, use it in a copy of a Minecraft 1.21.11 Fabric profile with Fabric API and Simple Voice Chat. Keep only one Pocket Phone JAR enabled. The Windows Search app uses an installed WebView2 Runtime. The faster front-camera path requires two compatible peers; there is no separate codec download.

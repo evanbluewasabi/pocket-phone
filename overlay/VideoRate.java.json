@@ -1,0 +1,13 @@
+{
+  "baseSha256":"207d7bf1c2f2e4dcfa8c540a0758c7bc2b972319ba804297c08faee9d6d6464c",
+  "targetSha256":"abb7f15ce174b55b1247ba5c4266a90010605fac9fcbe73f145321cae9e72a39",
+  "parts":[
+    {"from":0,"count":959},
+    {"insert":"void resum"},
+    {"from":2341,"count":20},
+    {"from":1719,"count":19},
+    {"insert":"lastPicture ="},
+    {"from":1314,"count":22},
+    {"from":956,"count":1562}
+  ]
+}

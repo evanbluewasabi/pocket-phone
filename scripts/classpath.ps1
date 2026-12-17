@@ -1,0 +1,12 @@
+$gradle=if($env:GRADLE_USER_HOME){$env:GRADLE_USER_HOME}else{Join-Path $HOME '.gradle'}
+$m=Join-Path $gradle 'caches/modules-2/files-2.1'
+$loom=Join-Path $gradle 'caches/fabric-loom'
+$asm=(Get-ChildItem "$m\org.ow2.asm\*\9.9\*\*.jar").FullName -join ';'
+$tr=(Get-ChildItem "$m\net.fabricmc\tiny-remapper\0.12.2\*\*.jar","$m\net.fabricmc\mapping-io\0.8.0\*\*.jar").FullName -join ';'
+$map=(Get-ChildItem "$loom\1.21.11\*\mappings.tiny").FullName
+$libs=(Get-Content $LibraryList -Raw).Trim().Trim('"').Split(';')
+$libs+=(Get-ChildItem "$m\org.jspecify\jspecify\1.0.0\*\*.jar").FullName
+$libs+=(Get-ChildItem "$m\org.apache.commons\commons-lang3\3.19.0\*\*.jar").FullName
+$mc=(Get-ChildItem "$loom\minecraftMaven\net\minecraft\minecraft-merged-intermediary" -Recurse -Filter *.jar).FullName
+$mixinextras=(Get-ChildItem "$m\io.github.llamalad7\mixinextras-fabric\0.5.0\*\mixinextras-fabric-0.5.0.jar" |Select-Object -First 1).FullName
+$libs+=$mixinextras
