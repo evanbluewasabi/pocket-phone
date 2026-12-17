@@ -1,4 +1,4 @@
-# Pocket Phone 2.0.31
+# Pocket Phone 2.0.32
 
 Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
 
