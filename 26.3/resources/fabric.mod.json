@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pocket",
+  "version": "${version}",
+  "name": "Pocket Phone",
+  "authors": ["evanredwasabi"],
+  "contributors": ["GumpDisease"],
+  "description": "Pocket Phone with Messages, voice and in-game video calls.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.pocket.PocketClient"
+    ],
+    "voicechat": [
+      "dev.pocket.PhoneVoice"
+    ]
+  },
+  "mixins": [
+    "pocket.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "voicechat": "*"
+  }
+}

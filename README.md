@@ -1,6 +1,11 @@
-# Pocket Phone 2.0.32
+# Pocket Phone
 
-Pocket Phone puts a handheld phone inside Minecraft Java 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
+| Minecraft (Fabric) | Version | Source |
+| --- | --- | --- |
+| Java 26.3 | 2.0.33 | [`26.3/`](26.3/README.md), together with the shared files in this folder |
+| Java 1.21.11 | 2.0.32 | This folder |
+
+Pocket Phone puts a handheld phone inside Minecraft Java 26.3 and 1.21.11 (Fabric). This overlay adds the first-person video-call pose, lock screen and Home editing, in-game Camera and Photos, Find My, Windows media controls, and a WebView2 Search app. Direct video can reach 30 FPS at 432×624 on two compatible Windows x64 clients. It uses Windows Media Foundation when available and falls back to JPEG when either side cannot use the codec. The webcam is never used.
 
 ## Current availability
 
@@ -30,7 +35,9 @@ This is a **source overlay**, not the full mod or a standalone Gradle project. I
 
 Original source contributions that evanredwasabi has rights to license are available under the [MIT License](LICENSE). Keep the copyright and license notices when reusing them. The original mod, third-party materials, and assembled release JARs are not licensed as a whole by this repository. See [license scope](LICENSE-SCOPE.md) and [source provenance](docs/PROVENANCE.md).
 
-## Build on Windows
+## Build the 1.21.11 version on Windows
+
+These steps are for 1.21.11 only. See [`26.3/README.md`](26.3/README.md) for what the 26.3 port contains and needs.
 
 Use PowerShell 7 (`pwsh`), a JDK with Java 21 or later, and the in-box 64-bit .NET Framework C# compiler. The scripts run from already-populated Fabric Loom/Gradle caches; they do not install dependencies, log in or launch Minecraft. A fresh Windows machine without the local inputs below cannot build this overlay from the clone alone.
 

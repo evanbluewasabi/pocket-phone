@@ -1,0 +1,14 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.20.2' }
+group='dev.pocket'
+version='2.0.33+26.3'
+repositories { maven { url='https://maven.maxhenkel.de/repository/public' } }
+dependencies {
+  minecraft 'com.mojang:minecraft:26.3'
+  implementation 'net.fabricmc:fabric-loader:0.20.1'
+  implementation 'net.fabricmc.fabric-api:fabric-api:0.170.0+26.3'
+  compileOnly 'de.maxhenkel.voicechat:voicechat-api:2.6.27'
+}
+java { sourceCompatibility=JavaVersion.VERSION_25; targetCompatibility=JavaVersion.VERSION_25 }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8'; options.release=25; options.compilerArgs+=['-Xmaxerrs','2000','-proc:none'] }
+tasks.register('cpOut'){ def f=configurations.compileClasspath; doLast{ new File(projectDir,'cp.txt').text=f.files.join('\n') } }
+processResources { inputs.property('version',version); filesMatching('fabric.mod.json'){ expand(version:project.version) } }

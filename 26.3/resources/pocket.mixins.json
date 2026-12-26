@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "dev.pocket.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ArmMixin",
+    "FirstPersonMixin",
+    "FrontCameraContextMixin",
+    "FrontExtractMixin",
+    "FrontRenderMixin",
+    "FrontSectionsMixin",
+    "FrontSkyMixin",
+    "GameRendererAccess",
+    "PlayerRenderMixin",
+    "ReachMixin",
+    "SelfieMixin",
+    "WorldCameraMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
