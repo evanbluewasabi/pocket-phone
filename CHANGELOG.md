@@ -1,12 +1,12 @@
 # Pocket Phone version history
 
-This is a historical changelog for the Fabric builds. Everything up to 2.0.32 is for Minecraft Java **1.21.11**; 2.0.33 is for **26.3**. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The [latest published GitHub release](https://github.com/evanbluewasabi/pocket-phone/releases/latest) is **2.0.32**. Older files are retained for comparison and troubleshooting, not recommended over the current release.
+This is a historical changelog for the Fabric builds. Everything up to 2.0.32 is for Minecraft Java **1.21.11**; 2.0.33 is for **26.3**. A “fixed” entry describes the behavior verified for that build, not a guarantee across all servers, Windows installations, or modpacks. The latest published GitHub releases are [**2.0.33**](https://github.com/evanbluewasabi/pocket-phone/releases/tag/v2.0.33) for 26.3 and [**2.0.32**](https://github.com/evanbluewasabi/pocket-phone/releases/tag/v2.0.32) for 1.21.11. Older files are retained for comparison and troubleshooting, not recommended over the current release.
 
 ## 2.0.33: Minecraft 26.3
 
 Ported to Minecraft Java 26.3 with every 2.0.32 feature carried over. Keyboard input, file choosing, the front camera and the seed map were rewritten for 26.3. The full in-game test passed on OpenGL and Vulkan, and two 26.3 clients held a video call at about 30 FPS in both directions.
 
-This version runs only on 26.3; keep 2.0.32 on 1.21.11. The call code of both versions exchanged video and voice data in a headless test. The live Internet relay, a real microphone, live YouTube and shader packs were not tested. Source and details are in [`26.3/`](26.3/README.md). The JAR is not published as a GitHub release.
+This version runs only on 26.3; keep 2.0.32 on 1.21.11. The call code of both versions exchanged video and voice data in a headless test. The live Internet relay, a real microphone, live YouTube and shader packs were not tested. Source and details are in [`26.3/`](26.3/README.md).
 
 ## 2.0.32: Mod Menu contributor credit
 
